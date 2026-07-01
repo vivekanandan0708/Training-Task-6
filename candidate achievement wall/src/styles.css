@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #eef2ff, #dbeafe);
+}
+
+.page {
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.header h1 {
+  color: #1e3a8a;
+}
+
+.header p {
+  color: #475569;
+}
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.icon {
+  font-size: 35px;
+  background: #eff6ff;
+  padding: 12px;
+  border-radius: 50%;
+}
+
+.card h2 {
+  margin: 0 0 10px;
+  color: #0f172a;
+}
+
+.type {
+  background: #2563eb;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.card p {
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.date {
+  font-weight: bold;
+  color: #16a34a;
+}
+
+@media(max-width:600px){
+  .page{
+    padding:20px;
+  }
+}
